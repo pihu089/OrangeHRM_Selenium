@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="16.067" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-19T15:22:40.880362900Z">
+<testcase classname="Orange HRM Automation" name="Search employee in Admin page using Excel data" time="15.801">
+<system-out><![CDATA[
+Given user navigates to LoginPage...........................................passed
+When I enter Username and Password..........................................passed
+Then login should be successful.............................................passed
+Given I am on the Admin page................................................passed
+When I search employee from excel row 1.....................................passed
+Then Employee search results should be displayed............................passed
+]]></system-out>
+</testcase>
+</testsuite>
